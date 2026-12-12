@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://climbwestmichigan.com/sitemap.xml
